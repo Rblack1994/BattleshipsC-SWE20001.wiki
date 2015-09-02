@@ -1,0 +1,1 @@
+* Ship placement before game starts is buggy, can't place ships as intended.
