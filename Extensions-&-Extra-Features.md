@@ -2,3 +2,4 @@
 
 + Confirmation when quit button pressed
 + some acknowledgement when difficulty changed
++ ship hover when placing ships
