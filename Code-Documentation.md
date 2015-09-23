@@ -36,7 +36,8 @@ An improved description for the summary of the file could be:
 •	As stated earlier, having descriptions of global variables in files will not only help the original coder remember what the variables are used for but additionally assists anyone else who attempts to read and understand the code.
 As seen in DeploymentController.cs: 
 
-`static class DeploymentController
+`
+static class DeploymentController
 {
     private const int SHIPS_TOP = 98;
     private const int SHIPS_LEFT = 20;
@@ -53,7 +54,8 @@ As seen in DeploymentController.cs:
     private const int DIR_BUTTONS_WIDTH = 47;
     private const int TEXT_OFFSET = 5;
     private static Direction _currentDirection = Direction.UpDown; 
-}`
+}
+`
 
 
 There is no descriptions for what any of these values mean in the constructor of this class. Even a few words, especially for the SHIPS_ variables as the HEIGHT dimension could be interpreted  in multiple directions. I have added an example of what would be expected in the documentation in red.
